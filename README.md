@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/agentdoctor.png" alt="AgentDoctor Logo" width="200" />
+<img src="./assets/agentdoctor.png" alt="AgentDoctor Logo" width="300" />
 
 # 🩺 AgentDoctor
 
